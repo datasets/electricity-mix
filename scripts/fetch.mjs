@@ -15,7 +15,7 @@
 // User-Agent with a project contact; no personal details are sent.
 
 import { createHash } from "node:crypto";
-import { writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -30,10 +30,20 @@ const FILES = [
 ];
 const HEADER_START = "Area,ISO 3 code,Year,Area type,Electricity source,Is aggregated source,Generation (TWh)";
 
+const SOURCES = join(ARCHIVE, "sources.json");
+const previous = existsSync(SOURCES) ? JSON.parse(readFileSync(SOURCES, "utf8")).files : [];
 const out = { retrieved: new Date().toISOString().slice(0, 10), files: [] };
 for (const { name, url } of FILES) {
   const res = await fetch(url, { headers: { "User-Agent": UA } });
-  if (!res.ok) throw new Error(`${name}: HTTP ${res.status}`);
+  if (!res.ok) {
+    // Only the CSV is required. Ember's web pages refuse some hosts (403 from
+    // GitHub Actions), so keep the archived copy of a page and its old record.
+    if (name === CSV_NAME) throw new Error(`${name}: HTTP ${res.status}`);
+    const old = previous.find((f) => f.name === name);
+    if (old) out.files.push(old);
+    console.warn(`${name}: HTTP ${res.status}, keeping the archived copy`);
+    continue;
+  }
   const buf = Buffer.from(await res.arrayBuffer());
   if (name === CSV_NAME) {
     // Fail before writing if Ember changed the format or served an error page.
@@ -46,4 +56,4 @@ for (const { name, url } of FILES) {
   out.files.push({ name, url, bytes: buf.length, sha256, lastModified: res.headers.get("last-modified") });
   console.log(`${name}  ${buf.length} bytes  sha256 ${sha256}  last-modified ${res.headers.get("last-modified")}`);
 }
-writeFileSync(join(ARCHIVE, "sources.json"), JSON.stringify(out, null, 2) + "\n");
+writeFileSync(SOURCES, JSON.stringify(out, null, 2) + "\n");
