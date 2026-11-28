@@ -1,0 +1,36 @@
+# Fetches Ember's Yearly Electricity Data (global CSV) and rebuilds data/*.csv.
+# Ember updates the yearly data twice a month (first and third week), so this
+# runs on the 9th and 24th of each month (UTC) and commits only when the data changed.
+name: update
+on:
+  schedule:
+    - cron: "23 6 9,24 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch Ember files
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: node scripts/build.mjs
+      - name: Commit if the data changed
+        run: |
+          if git diff --quiet -- data/ archive/release_generation_yearly_global.csv; then
+            echo "Ember data unchanged; nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ archive/
+          git commit -m "Update electricity data from Ember ($(node -p 'require("./archive/sources.json").files[0].lastModified'))"
+          git push

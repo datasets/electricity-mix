@@ -1,0 +1,225 @@
+area,iso3_code,area_type,continent,ember_region,eu_member,oecd_member,g20_member,g7_member,asean_member,first_year,last_year
+Afghanistan,AFG,country,Asia,Asia,false,false,false,false,false,2000,2024
+Albania,ALB,country,Europe,Europe,false,false,false,false,false,2000,2025
+Algeria,DZA,country,Africa,Africa,false,false,false,false,false,2000,2024
+American Samoa,ASM,country,Oceania,Oceania,false,false,false,false,false,2000,2024
+Angola,AGO,country,Africa,Africa,false,false,false,false,false,2000,2024
+Antigua and Barbuda,ATG,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Argentina,ARG,country,South America,Latin America and Caribbean,false,false,true,false,false,1985,2025
+Armenia,ARM,country,Asia,Asia,false,false,false,false,false,2000,2025
+Aruba,ABW,country,South America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Australia,AUS,country,Oceania,Oceania,false,true,true,false,false,1985,2025
+Austria,AUT,country,Europe,Europe,true,true,false,false,false,1990,2025
+Azerbaijan,AZE,country,Asia,Asia,false,false,false,false,false,2000,2025
+Bahamas,BHS,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Bahrain,BHR,country,Asia,Middle East,false,false,false,false,false,2000,2024
+Bangladesh,BGD,country,Asia,Asia,false,false,false,false,false,2000,2025
+Barbados,BRB,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Belarus,BLR,country,Europe,Europe,false,false,false,false,false,2000,2025
+Belgium,BEL,country,Europe,Europe,true,true,false,false,false,1990,2025
+Belize,BLZ,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Benin,BEN,country,Africa,Africa,false,false,false,false,false,2000,2024
+Bhutan,BTN,country,Asia,Asia,false,false,false,false,false,2000,2024
+Bolivia,BOL,country,South America,Latin America and Caribbean,false,false,false,false,false,2000,2025
+Bosnia Herzegovina,BIH,country,Europe,Europe,false,false,false,false,false,2000,2025
+Botswana,BWA,country,Africa,Africa,false,false,false,false,false,2000,2024
+Brazil,BRA,country,South America,Latin America and Caribbean,false,false,true,false,false,1985,2025
+Brunei Darussalam,BRN,country,Asia,Asia,false,false,false,false,true,2000,2024
+Bulgaria,BGR,country,Europe,Europe,true,false,false,false,false,1990,2025
+Burkina Faso,BFA,country,Africa,Africa,false,false,false,false,false,2000,2024
+Burundi,BDI,country,Africa,Africa,false,false,false,false,false,2000,2024
+Cabo Verde,CPV,country,Africa,Africa,false,false,false,false,false,2000,2024
+Cambodia,KHM,country,Asia,Asia,false,false,false,false,true,2000,2025
+Cameroon,CMR,country,Africa,Africa,false,false,false,false,false,2000,2024
+Canada,CAN,country,North America,North America,false,true,true,true,false,1985,2025
+Cayman Islands,CYM,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Central African Republic,CAF,country,Africa,Africa,false,false,false,false,false,2000,2023
+Chad,TCD,country,Africa,Africa,false,false,false,false,false,2000,2024
+Chile,CHL,country,South America,Latin America and Caribbean,false,true,false,false,false,2000,2025
+China,CHN,country,Asia,Asia,false,false,true,false,false,1985,2025
+Colombia,COL,country,South America,Latin America and Caribbean,false,true,false,false,false,2000,2025
+Comoros,COM,country,Africa,Africa,false,false,false,false,false,2000,2023
+Congo,COG,country,Africa,Africa,false,false,false,false,false,2000,2024
+Congo (DRC),COD,country,Africa,Africa,false,false,false,false,false,2000,2024
+Cook Islands (the),COK,country,Oceania,Oceania,false,false,false,false,false,2000,2024
+Costa Rica,CRI,country,North America,Latin America and Caribbean,false,true,false,false,false,2000,2025
+Cote d'Ivoire,CIV,country,Africa,Africa,false,false,false,false,false,2000,2024
+Croatia,HRV,country,Europe,Europe,true,false,false,false,false,1990,2025
+Cuba,CUB,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Cyprus,CYP,country,Europe,Europe,true,false,false,false,false,1990,2025
+Czechia,CZE,country,Europe,Europe,true,true,false,false,false,1990,2025
+Denmark,DNK,country,Europe,Europe,true,true,false,false,false,1990,2025
+Djibouti,DJI,country,Africa,Africa,false,false,false,false,false,2000,2024
+Dominica,DMA,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2023
+Dominican Republic,DOM,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2025
+Ecuador,ECU,country,South America,Latin America and Caribbean,false,false,false,false,false,2000,2025
+Egypt,EGY,country,Africa,Africa,false,false,false,false,false,1985,2025
+El Salvador,SLV,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2025
+Equatorial Guinea,GNQ,country,Africa,Africa,false,false,false,false,false,2000,2024
+Eritrea,ERI,country,Africa,Africa,false,false,false,false,false,2000,2024
+Estonia,EST,country,Europe,Europe,true,true,false,false,false,1990,2025
+Eswatini,SWZ,country,Africa,Africa,false,false,false,false,false,2000,2024
+Ethiopia,ETH,country,Africa,Africa,false,false,false,false,false,2000,2025
+Falkland Islands (Malvinas),FLK,country,South America,Latin America and Caribbean,false,false,false,false,false,2000,2023
+Faroe Islands,FRO,country,Europe,Europe,false,false,false,false,false,2000,2023
+Fiji,FJI,country,Oceania,Oceania,false,false,false,false,false,2000,2024
+Finland,FIN,country,Europe,Europe,true,true,false,false,false,1990,2025
+France,FRA,country,Europe,Europe,true,true,true,true,false,1990,2025
+French Guiana,GUF,country,South America,Latin America and Caribbean,false,false,false,false,false,2000,2023
+French Polynesia,PYF,country,Oceania,Oceania,false,false,false,false,false,2000,2024
+Gabon,GAB,country,Africa,Africa,false,false,false,false,false,2000,2024
+Gambia,GMB,country,Africa,Africa,false,false,false,false,false,2000,2024
+Georgia,GEO,country,Asia,Asia,false,false,false,false,false,2000,2025
+Germany,DEU,country,Europe,Europe,true,true,true,true,false,1985,2025
+Ghana,GHA,country,Africa,Africa,false,false,false,false,false,2000,2024
+Greece,GRC,country,Europe,Europe,true,true,false,false,false,1990,2025
+Greenland,GRL,country,North America,North America,false,false,false,false,false,2000,2024
+Grenada,GRD,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Guadeloupe,GLP,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2023
+Guam,GUM,country,Oceania,Oceania,false,false,false,false,false,2000,2024
+Guatemala,GTM,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Guinea,GIN,country,Africa,Africa,false,false,false,false,false,2000,2024
+Guinea-Bissau,GNB,country,Africa,Africa,false,false,false,false,false,2000,2024
+Guyana,GUY,country,South America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Haiti,HTI,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Honduras,HND,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Hong Kong (SAR of China),HKG,country,Asia,Asia,false,false,false,false,false,2000,2024
+Hungary,HUN,country,Europe,Europe,true,true,false,false,false,1990,2025
+Iceland,ISL,country,Europe,Europe,false,true,false,false,false,2000,2025
+India,IND,country,Asia,Asia,false,false,true,false,false,1985,2025
+Indonesia,IDN,country,Asia,Asia,false,false,true,false,true,2000,2025
+Iran,IRN,country,Asia,Middle East,false,false,false,false,false,1985,2025
+Iraq,IRQ,country,Asia,Middle East,false,false,false,false,false,2000,2024
+Ireland,IRL,country,Europe,Europe,true,true,false,false,false,1990,2025
+Israel,ISR,country,Asia,Middle East,false,true,false,false,false,2000,2025
+Italy,ITA,country,Europe,Europe,true,true,true,true,false,1990,2025
+Jamaica,JAM,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Japan,JPN,country,Asia,Asia,false,true,true,true,false,1985,2025
+Jordan,JOR,country,Asia,Middle East,false,false,false,false,false,2000,2024
+Kazakhstan,KAZ,country,Asia,Asia,false,false,false,false,false,1985,2025
+Kenya,KEN,country,Africa,Africa,false,false,false,false,false,2000,2025
+Kiribati,KIR,country,Oceania,Oceania,false,false,false,false,false,2000,2024
+Kosovo,XKX,country,Europe,Europe,false,false,false,false,false,2000,2025
+Kuwait,KWT,country,Asia,Middle East,false,false,false,false,false,2000,2025
+Kyrgyzstan,KGZ,country,Asia,Asia,false,false,false,false,false,2000,2025
+Lao PDR,LAO,country,Asia,Asia,false,false,false,false,true,2000,2024
+Latvia,LVA,country,Europe,Europe,true,true,false,false,false,1990,2025
+Lebanon,LBN,country,Asia,Middle East,false,false,false,false,false,2000,2024
+Lesotho,LSO,country,Africa,Africa,false,false,false,false,false,2000,2024
+Liberia,LBR,country,Africa,Africa,false,false,false,false,false,2000,2024
+Libya,LBY,country,Africa,Africa,false,false,false,false,false,2000,2024
+Lithuania,LTU,country,Europe,Europe,true,true,false,false,false,1990,2025
+Luxembourg,LUX,country,Europe,Europe,true,true,false,false,false,1990,2025
+Macao (SAR of China),MAC,country,Asia,Asia,false,false,false,false,false,2000,2024
+Madagascar,MDG,country,Africa,Africa,false,false,false,false,false,2000,2024
+Malawi,MWI,country,Africa,Africa,false,false,false,false,false,2000,2024
+Malaysia,MYS,country,Asia,Asia,false,false,false,false,true,1985,2025
+Maldives,MDV,country,Asia,Asia,false,false,false,false,false,2000,2024
+Mali,MLI,country,Africa,Africa,false,false,false,false,false,2000,2024
+Malta,MLT,country,Europe,Europe,true,false,false,false,false,1990,2025
+Martinique,MTQ,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2023
+Mauritania,MRT,country,Africa,Africa,false,false,false,false,false,2000,2024
+Mauritius,MUS,country,Africa,Africa,false,false,false,false,false,2000,2024
+Mexico,MEX,country,North America,Latin America and Caribbean,false,true,true,false,false,1985,2025
+Moldova,MDA,country,Europe,Europe,false,false,false,false,false,2000,2025
+Mongolia,MNG,country,Asia,Asia,false,false,false,false,false,2000,2025
+Montenegro,MNE,country,Europe,Europe,false,false,false,false,false,2005,2025
+Montserrat,MSR,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Morocco,MAR,country,Africa,Africa,false,false,false,false,false,2000,2025
+Mozambique,MOZ,country,Africa,Africa,false,false,false,false,false,2000,2024
+Myanmar,MMR,country,Asia,Asia,false,false,false,false,true,2000,2024
+Namibia,NAM,country,Africa,Africa,false,false,false,false,false,2000,2024
+Nauru,NRU,country,Oceania,Oceania,false,false,false,false,false,2000,2024
+Nepal,NPL,country,Asia,Asia,false,false,false,false,false,2000,2024
+Netherlands,NLD,country,Europe,Europe,true,true,false,false,false,1990,2025
+New Caledonia,NCL,country,Oceania,Oceania,false,false,false,false,false,2000,2024
+New Zealand,NZL,country,Oceania,Oceania,false,true,false,false,false,2000,2025
+Nicaragua,NIC,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Niger,NER,country,Africa,Africa,false,false,false,false,false,2000,2024
+Nigeria,NGA,country,Africa,Africa,false,false,false,false,false,2000,2025
+North Korea,PRK,country,Asia,Asia,false,false,false,false,false,2000,2024
+North Macedonia,MKD,country,Europe,Europe,false,false,false,false,false,1990,2025
+Norway,NOR,country,Europe,Europe,false,true,false,false,false,1990,2025
+Oman,OMN,country,Asia,Middle East,false,false,false,false,false,2000,2025
+Pakistan,PAK,country,Asia,Asia,false,false,false,false,false,2000,2025
+Palestine (State of),PSE,country,Asia,Middle East,false,false,false,false,false,2000,2024
+Panama,PAN,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Papua New Guinea,PNG,country,Oceania,Oceania,false,false,false,false,false,2000,2024
+Paraguay,PRY,country,South America,Latin America and Caribbean,false,false,false,false,false,2000,2025
+Peru,PER,country,South America,Latin America and Caribbean,false,false,false,false,false,2000,2025
+Poland,POL,country,Europe,Europe,true,true,false,false,false,1990,2025
+Portugal,PRT,country,Europe,Europe,true,true,false,false,false,1990,2025
+Puerto Rico,PRI,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2025
+Qatar,QAT,country,Asia,Middle East,false,false,false,false,false,2000,2024
+Reunion,REU,country,Africa,Africa,false,false,false,false,false,2000,2023
+Romania,ROU,country,Europe,Europe,true,false,false,false,false,1990,2025
+Russia,RUS,country,Europe,Europe,false,false,true,false,false,1985,2025
+Rwanda,RWA,country,Africa,Africa,false,false,false,false,false,2000,2024
+Saint Kitts and Nevis,KNA,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Saint Lucia,LCA,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Saint Pierre and Miquelon,SPM,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2023
+Saint Vincent and the Grenadines,VCT,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Samoa,WSM,country,Oceania,Oceania,false,false,false,false,false,2000,2024
+Sao Tome and Principe,STP,country,Africa,Africa,false,false,false,false,false,2000,2023
+Saudi Arabia,SAU,country,Asia,Middle East,false,false,true,false,false,1985,2025
+Senegal,SEN,country,Africa,Africa,false,false,false,false,false,2000,2024
+Serbia,SRB,country,Europe,Europe,false,false,false,false,false,1990,2025
+Seychelles,SYC,country,Africa,Africa,false,false,false,false,false,2000,2024
+Sierra Leone,SLE,country,Africa,Africa,false,false,false,false,false,2000,2024
+Singapore,SGP,country,Asia,Asia,false,false,false,false,true,2000,2025
+Slovakia,SVK,country,Europe,Europe,true,true,false,false,false,1990,2025
+Slovenia,SVN,country,Europe,Europe,true,true,false,false,false,1990,2025
+Solomon Islands,SLB,country,Oceania,Oceania,false,false,false,false,false,2000,2024
+Somalia,SOM,country,Africa,Africa,false,false,false,false,false,2000,2024
+South Africa,ZAF,country,Africa,Africa,false,false,true,false,false,2000,2025
+South Korea,KOR,country,Asia,Asia,false,true,true,false,false,1985,2025
+South Sudan,SSD,country,Africa,Africa,false,false,false,false,false,2012,2024
+Spain,ESP,country,Europe,Europe,true,true,false,false,false,1990,2025
+Sri Lanka,LKA,country,Asia,Asia,false,false,false,false,false,2000,2025
+Sudan,SDN,country,Africa,Africa,false,false,false,false,false,2000,2024
+Suriname,SUR,country,South America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Sweden,SWE,country,Europe,Europe,true,true,false,false,false,1990,2025
+Switzerland,CHE,country,Europe,Europe,false,true,false,false,false,2000,2025
+Syria,SYR,country,Asia,Middle East,false,false,false,false,false,2000,2024
+Taiwan (China),TWN,country,Asia,Asia,false,false,false,false,false,1985,2025
+Tajikistan,TJK,country,Asia,Asia,false,false,false,false,false,2000,2025
+Tanzania (the United Republic of),TZA,country,Africa,Africa,false,false,false,false,false,2000,2024
+Thailand,THA,country,Asia,Asia,false,false,false,false,true,1985,2025
+The Philippines,PHL,country,Asia,Asia,false,false,false,false,true,2000,2025
+Togo,TGO,country,Africa,Africa,false,false,false,false,false,2000,2024
+Tonga,TON,country,Oceania,Oceania,false,false,false,false,false,2000,2024
+Trinidad and Tobago,TTO,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Tunisia,TUN,country,Africa,Africa,false,false,false,false,false,2000,2025
+Türkiye,TUR,country,Asia,Europe,false,true,true,false,false,1990,2025
+Turkmenistan,TKM,country,Asia,Asia,false,false,false,false,false,2000,2024
+Turks and Caicos Islands,TCA,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Uganda,UGA,country,Africa,Africa,false,false,false,false,false,2000,2024
+Ukraine,UKR,country,Europe,Europe,false,false,false,false,false,1985,2022
+United Arab Emirates,ARE,country,Asia,Middle East,false,false,false,false,false,1985,2025
+United Kingdom,GBR,country,Europe,Europe,false,true,true,true,false,1985,2025
+United States,USA,country,North America,North America,false,true,true,true,false,2000,2025
+Uruguay,URY,country,South America,Latin America and Caribbean,false,false,false,false,false,2000,2025
+Uzbekistan,UZB,country,Asia,Asia,false,false,false,false,false,2000,2025
+Vanuatu,VUT,country,Oceania,Oceania,false,false,false,false,false,2000,2023
+Venezuela,VEN,country,South America,Latin America and Caribbean,false,false,false,false,false,2000,2024
+Viet Nam,VNM,country,Asia,Asia,false,false,false,false,true,1985,2025
+Virgin Islands (British),VGB,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2023
+Virgin Islands (U.S.),VIR,country,North America,Latin America and Caribbean,false,false,false,false,false,2000,2023
+Yemen,YEM,country,Asia,Middle East,false,false,false,false,false,2000,2024
+Zambia,ZMB,country,Africa,Africa,false,false,false,false,false,2000,2024
+Zimbabwe,ZWE,country,Africa,Africa,false,false,false,false,false,2000,2024
+Africa,,region,,,,,,,,2000,2025
+ASEAN,,region,,,,,,,,2000,2025
+Asia,,region,,,,,,,,2000,2025
+AU,,region,,,,,,,,2000,2025
+EU,,region,,,,,,,,2000,2025
+Europe,,region,,,,,,,,2000,2025
+G20,,region,,,,,,,,2000,2025
+G7,,region,,,,,,,,2000,2025
+Latin America and Caribbean,,region,,,,,,,,2000,2025
+MENA,,region,,,,,,,,2000,2025
+Middle East,,region,,,,,,,,2000,2025
+North America,,region,,,,,,,,2000,2025
+Oceania,,region,,,,,,,,2000,2025
+OECD,,region,,,,,,,,2000,2025
+World,,region,,,,,,,,2000,2025
