@@ -135,12 +135,12 @@
           {
             "name": "total_generation_twh",
             "type": "number",
-            "description": "Total electricity generation, TWh (sum of the nine sources)."
+            "description": "Total electricity generation, TWh, as published by Ember; the sum of the nine published source values may differ slightly because of rounding."
           },
           {
             "name": "demand_twh",
             "type": "number",
-            "description": "Electricity demand, TWh: generation plus net imports (Ember)."
+            "description": "Electricity demand, TWh, as published by Ember. Country demand is generation plus net imports. EU regional demand includes trade; other aggregate demand values equal generation, with net imports unpublished."
           },
           {
             "name": "net_imports_twh",
@@ -299,7 +299,7 @@
           {
             "name": "iso3_code",
             "type": "string",
-            "description": "ISO 3166-1 alpha-3 code for countries; empty for regions."
+            "description": "Country or economy code supplied by Ember, generally ISO 3166-1 alpha-3; XKX for Kosovo. Empty for regions."
           },
           {
             "name": "area_type",
@@ -325,27 +325,27 @@
           {
             "name": "eu_member",
             "type": "boolean",
-            "description": "Whether the country is a member of the EU, as Ember flags it today (current membership, not membership in each year: for example the United Kingdom is false for the EU throughout). Empty for regions."
+            "description": "Whether the country is a member of the EU, as recorded in the archived Ember release; this flag does not vary by historical year. Empty for regions."
           },
           {
             "name": "oecd_member",
             "type": "boolean",
-            "description": "Whether the country is a member of the OECD, as Ember flags it today (current membership, not membership in each year: for example the United Kingdom is false for the EU throughout). Empty for regions."
+            "description": "Whether the country is a member of the OECD, as recorded in the archived Ember release; this flag does not vary by historical year. Empty for regions."
           },
           {
             "name": "g20_member",
             "type": "boolean",
-            "description": "Whether the country is a member of the G20, as Ember flags it today (current membership, not membership in each year: for example the United Kingdom is false for the EU throughout). Empty for regions."
+            "description": "Whether the country is a member of the G20, as recorded in the archived Ember release; this flag does not vary by historical year. Empty for regions."
           },
           {
             "name": "g7_member",
             "type": "boolean",
-            "description": "Whether the country is a member of the G7, as Ember flags it today (current membership, not membership in each year: for example the United Kingdom is false for the EU throughout). Empty for regions."
+            "description": "Whether the country is a member of the G7, as recorded in the archived Ember release; this flag does not vary by historical year. Empty for regions."
           },
           {
             "name": "asean_member",
             "type": "boolean",
-            "description": "Whether the country is a member of the ASEAN, as Ember flags it today (current membership, not membership in each year: for example the United Kingdom is false for the EU throughout). Empty for regions."
+            "description": "Whether the country is a member of the ASEAN, as recorded in the archived Ember release; this flag does not vary by historical year. Empty for regions."
           },
           {
             "name": "first_year",

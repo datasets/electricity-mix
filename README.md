@@ -1,4 +1,4 @@
-How much electricity each country generates from coal, gas, other fossil fuels, nuclear, hydro, wind, solar, bioenergy and other renewables, year by year, in terawatt-hours (TWh) and as a share of its total generation. Covers 209 countries and economies and 15 of Ember's aggregates, including the World, the EU, the OECD and each continent, mostly from 2000 (some countries from 1985). Data from Ember's Yearly Electricity Data, updated monthly by a scheduled job. In Ember's release of 17 November 2026 the latest year is 2025.
+How much electricity each country generates from coal, gas, other fossil fuels, nuclear, hydro, wind, solar, bioenergy and other renewables, year by year, in terawatt-hours (TWh) and as a share of its total generation. Covers 209 countries and economies and 15 of Ember's aggregates, including the World, the EU, the OECD, Africa, Asia and Europe, mostly from 2000 (some countries from 1985). Data from Ember's Yearly Electricity Data, updated monthly by a scheduled job. In Ember's release of 17 November 2026 the latest year is 2025.
 
 ## What stands out
 
@@ -19,7 +19,7 @@ Three tables. Countries and aggregates sit in the same tables: filter on `area_t
 
 `data/summary.csv`: one row per area and year (6,307 rows). Best for spreadsheets and maps.
 
-- `total_generation_twh`, `demand_twh` (generation plus net imports), `net_imports_twh` (negative for net exporters).
+- `total_generation_twh`, `demand_twh` (Ember's electricity demand), `net_imports_twh` (negative for net exporters). Country demand is generation plus net imports. Ember includes trade in EU regional demand estimates; other aggregate demand values equal generation and have no published net-import figure.
 - `<source>_twh` and `<source>_share_pct` for each of the nine sources.
 - `fossil_share_pct`, `renewables_share_pct`, `wind_and_solar_share_pct`, `clean_share_pct` (renewables plus nuclear): Ember's group shares.
 - `largest_source`: the source with the most generation that year, calculated for this dataset.
@@ -31,8 +31,8 @@ The aggregates are Africa, ASEAN, Asia, AU (African Union), EU, Europe, G20, G7,
 ## Caveats
 
 - **The latest year is partly estimated.** Ember estimates a country's latest year from monthly data where annual statistics are not yet out, and estimates countries without data when it builds regional and World totals. In the November 2026 release, 2025 has 95 countries but every aggregate; 2024 has 194 countries. Values for recent years are revised in later releases.
-- **Gaps are left empty.** Where Ember gives no figure for a source in a year (common before 2000, when only 22 countries from 1985 and 52 from 1990 are covered), the cell is empty, not zero. Ember writes 0.0 for many sources a country does not use.
-- **Membership flags are current**, not historical: the United Kingdom is not flagged as an EU member in any year.
+- **Missing sources are not replaced with zero.** Where Ember provides no source row for an area-year, `summary.csv` leaves the corresponding cells empty and `generation.csv` omits that source row. Before 2000, coverage is limited to 22 countries from 1985 and 52 from 1990. Ember publishes 0.0 for many sources a country does not use.
+- **Membership flags reflect the archived Ember release**, not historical membership: the United Kingdom is not flagged as an EU member in any year.
 - Ember says it aims "to report all annual generation data as gross generation". Reporting of small distributed generation (rooftop solar, diesel generators) varies by country, and Ember models it only in some cases. See Ember's methodology.
 - Area names are Ember's (for example `Türkiye`, `Taiwan (China)`, `Bosnia Herzegovina`, `The Philippines`).
 
