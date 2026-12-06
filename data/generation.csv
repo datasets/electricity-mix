@@ -12266,23 +12266,23 @@ Denmark,DNK,country,2023,wind,19.39,57.215
 Denmark,DNK,country,2023,solar,3.66,10.8
 Denmark,DNK,country,2023,bioenergy,6.21,18.324
 Denmark,DNK,country,2023,other_renewables,0.0,0.0
-Denmark,DNK,country,2024,coal,1.75,4.972
-Denmark,DNK,country,2024,gas,0.91,2.585
-Denmark,DNK,country,2024,other_fossil,1.13,3.21
+Denmark,DNK,country,2024,coal,1.75,4.976
+Denmark,DNK,country,2024,gas,0.91,2.588
+Denmark,DNK,country,2024,other_fossil,1.13,3.213
 Denmark,DNK,country,2024,nuclear,0.0,0.0
 Denmark,DNK,country,2024,hydro,0.02,0.057
-Denmark,DNK,country,2024,wind,20.548,58.378
-Denmark,DNK,country,2024,solar,3.78,10.739
-Denmark,DNK,country,2024,bioenergy,7.06,20.058
+Denmark,DNK,country,2024,wind,20.517,58.341
+Denmark,DNK,country,2024,solar,3.78,10.749
+Denmark,DNK,country,2024,bioenergy,7.06,20.075
 Denmark,DNK,country,2024,other_renewables,0.0,0.0
-Denmark,DNK,country,2025,coal,0.896,2.516
-Denmark,DNK,country,2025,gas,0.518,1.455
-Denmark,DNK,country,2025,other_fossil,1.736,4.875
+Denmark,DNK,country,2025,coal,0.823,2.48
+Denmark,DNK,country,2025,gas,0.811,2.444
+Denmark,DNK,country,2025,other_fossil,1.108,3.339
 Denmark,DNK,country,2025,nuclear,0.0,0.0
-Denmark,DNK,country,2025,hydro,0.015,0.042
-Denmark,DNK,country,2025,wind,20.273,56.927
-Denmark,DNK,country,2025,solar,4.563,12.813
-Denmark,DNK,country,2025,bioenergy,7.611,21.372
+Denmark,DNK,country,2025,hydro,0.012,0.036
+Denmark,DNK,country,2025,wind,19.047,57.403
+Denmark,DNK,country,2025,solar,4.499,13.559
+Denmark,DNK,country,2025,bioenergy,6.882,20.74
 Denmark,DNK,country,2025,other_renewables,0.0,0.0
 Djibouti,DJI,country,2000,coal,0.0,0.0
 Djibouti,DJI,country,2000,gas,0.0,0.0
@@ -12842,122 +12842,122 @@ Dominican Republic,DOM,country,2012,wind,0.1,0.592
 Dominican Republic,DOM,country,2012,solar,0.0,0.0
 Dominican Republic,DOM,country,2012,bioenergy,0.17,1.006
 Dominican Republic,DOM,country,2012,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2013,coal,2.21,12.472
-Dominican Republic,DOM,country,2013,gas,4.45,25.113
-Dominican Republic,DOM,country,2013,other_fossil,8.75,49.379
+Dominican Republic,DOM,country,2013,coal,2.21,12.479
+Dominican Republic,DOM,country,2013,gas,4.45,25.127
+Dominican Republic,DOM,country,2013,other_fossil,8.75,49.407
 Dominican Republic,DOM,country,2013,nuclear,0.0,0.0
-Dominican Republic,DOM,country,2013,hydro,1.88,10.609
-Dominican Republic,DOM,country,2013,wind,0.24,1.354
-Dominican Republic,DOM,country,2013,solar,0.01,0.056
+Dominican Republic,DOM,country,2013,hydro,1.88,10.615
+Dominican Republic,DOM,country,2013,wind,0.24,1.355
+Dominican Republic,DOM,country,2013,solar,0.0,0.0
 Dominican Republic,DOM,country,2013,bioenergy,0.18,1.016
 Dominican Republic,DOM,country,2013,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2014,coal,2.42,14.005
-Dominican Republic,DOM,country,2014,gas,4.28,24.769
-Dominican Republic,DOM,country,2014,other_fossil,8.83,51.1
+Dominican Republic,DOM,country,2014,coal,2.42,14.021
+Dominican Republic,DOM,country,2014,gas,4.28,24.797
+Dominican Republic,DOM,country,2014,other_fossil,8.83,51.159
 Dominican Republic,DOM,country,2014,nuclear,0.0,0.0
-Dominican Republic,DOM,country,2014,hydro,1.32,7.639
-Dominican Republic,DOM,country,2014,wind,0.24,1.389
-Dominican Republic,DOM,country,2014,solar,0.02,0.116
-Dominican Republic,DOM,country,2014,bioenergy,0.17,0.984
+Dominican Republic,DOM,country,2014,hydro,1.32,7.648
+Dominican Republic,DOM,country,2014,wind,0.24,1.39
+Dominican Republic,DOM,country,2014,solar,0.0,0.0
+Dominican Republic,DOM,country,2014,bioenergy,0.17,0.985
 Dominican Republic,DOM,country,2014,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2015,coal,2.31,12.833
-Dominican Republic,DOM,country,2015,gas,4.28,23.778
-Dominican Republic,DOM,country,2015,other_fossil,9.99,55.5
+Dominican Republic,DOM,country,2015,coal,2.31,12.834
+Dominican Republic,DOM,country,2015,gas,4.28,23.779
+Dominican Republic,DOM,country,2015,other_fossil,9.99,55.504
 Dominican Republic,DOM,country,2015,nuclear,0.0,0.0
 Dominican Republic,DOM,country,2015,hydro,0.93,5.167
 Dominican Republic,DOM,country,2015,wind,0.29,1.611
-Dominican Republic,DOM,country,2015,solar,0.03,0.167
-Dominican Republic,DOM,country,2015,bioenergy,0.17,0.944
+Dominican Republic,DOM,country,2015,solar,0.029,0.161
+Dominican Republic,DOM,country,2015,bioenergy,0.17,0.945
 Dominican Republic,DOM,country,2015,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2016,coal,2.36,12.567
-Dominican Republic,DOM,country,2016,gas,3.82,20.341
-Dominican Republic,DOM,country,2016,other_fossil,10.52,56.017
+Dominican Republic,DOM,country,2016,coal,2.36,12.574
+Dominican Republic,DOM,country,2016,gas,3.82,20.352
+Dominican Republic,DOM,country,2016,other_fossil,10.52,56.048
 Dominican Republic,DOM,country,2016,nuclear,0.0,0.0
-Dominican Republic,DOM,country,2016,hydro,1.5,7.987
-Dominican Republic,DOM,country,2016,wind,0.32,1.704
-Dominican Republic,DOM,country,2016,solar,0.08,0.426
-Dominican Republic,DOM,country,2016,bioenergy,0.18,0.958
+Dominican Republic,DOM,country,2016,hydro,1.5,7.992
+Dominican Republic,DOM,country,2016,wind,0.32,1.705
+Dominican Republic,DOM,country,2016,solar,0.069,0.368
+Dominican Republic,DOM,country,2016,bioenergy,0.18,0.959
 Dominican Republic,DOM,country,2016,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2017,coal,2.41,12.552
-Dominican Republic,DOM,country,2017,gas,5.5,28.646
-Dominican Republic,DOM,country,2017,other_fossil,8.25,42.969
+Dominican Republic,DOM,country,2017,coal,2.41,12.564
+Dominican Republic,DOM,country,2017,gas,5.5,28.672
+Dominican Republic,DOM,country,2017,other_fossil,8.25,43.008
 Dominican Republic,DOM,country,2017,nuclear,0.0,0.0
-Dominican Republic,DOM,country,2017,hydro,2.17,11.302
-Dominican Republic,DOM,country,2017,wind,0.39,2.031
-Dominican Republic,DOM,country,2017,solar,0.14,0.729
-Dominican Republic,DOM,country,2017,bioenergy,0.34,1.771
+Dominican Republic,DOM,country,2017,hydro,2.17,11.312
+Dominican Republic,DOM,country,2017,wind,0.39,2.033
+Dominican Republic,DOM,country,2017,solar,0.122,0.636
+Dominican Republic,DOM,country,2017,bioenergy,0.34,1.772
 Dominican Republic,DOM,country,2017,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2018,coal,2.28,11.633
-Dominican Republic,DOM,country,2018,gas,4.74,24.184
-Dominican Republic,DOM,country,2018,other_fossil,9.88,50.408
+Dominican Republic,DOM,country,2018,coal,2.28,11.644
+Dominican Republic,DOM,country,2018,gas,4.74,24.207
+Dominican Republic,DOM,country,2018,other_fossil,9.88,50.456
 Dominican Republic,DOM,country,2018,nuclear,0.0,0.0
-Dominican Republic,DOM,country,2018,hydro,1.76,8.98
-Dominican Republic,DOM,country,2018,wind,0.5,2.551
-Dominican Republic,DOM,country,2018,solar,0.23,1.173
-Dominican Republic,DOM,country,2018,bioenergy,0.21,1.071
+Dominican Republic,DOM,country,2018,hydro,1.76,8.988
+Dominican Republic,DOM,country,2018,wind,0.5,2.553
+Dominican Republic,DOM,country,2018,solar,0.211,1.078
+Dominican Republic,DOM,country,2018,bioenergy,0.21,1.072
 Dominican Republic,DOM,country,2018,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2019,coal,3.56,16.729
-Dominican Republic,DOM,country,2019,gas,5.55,26.081
-Dominican Republic,DOM,country,2019,other_fossil,9.5,44.643
+Dominican Republic,DOM,country,2019,coal,3.56,16.709
+Dominican Republic,DOM,country,2019,gas,5.55,26.049
+Dominican Republic,DOM,country,2019,other_fossil,9.5,44.589
 Dominican Republic,DOM,country,2019,nuclear,0.0,0.0
-Dominican Republic,DOM,country,2019,hydro,1.3,6.109
-Dominican Republic,DOM,country,2019,wind,0.79,3.712
-Dominican Republic,DOM,country,2019,solar,0.37,1.739
-Dominican Republic,DOM,country,2019,bioenergy,0.21,0.987
+Dominican Republic,DOM,country,2019,hydro,1.3,6.102
+Dominican Republic,DOM,country,2019,wind,0.79,3.708
+Dominican Republic,DOM,country,2019,solar,0.396,1.859
+Dominican Republic,DOM,country,2019,bioenergy,0.21,0.986
 Dominican Republic,DOM,country,2019,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2020,coal,5.97,30.631
-Dominican Republic,DOM,country,2020,gas,6.25,32.068
-Dominican Republic,DOM,country,2020,other_fossil,4.12,21.139
+Dominican Republic,DOM,country,2020,coal,5.97,30.592
+Dominican Republic,DOM,country,2020,gas,6.25,32.026
+Dominican Republic,DOM,country,2020,other_fossil,4.12,21.112
 Dominican Republic,DOM,country,2020,nuclear,0.0,0.0
-Dominican Republic,DOM,country,2020,hydro,1.29,6.619
-Dominican Republic,DOM,country,2020,wind,1.07,5.49
-Dominican Republic,DOM,country,2020,solar,0.6,3.079
-Dominican Republic,DOM,country,2020,bioenergy,0.19,0.975
+Dominican Republic,DOM,country,2020,hydro,1.29,6.61
+Dominican Republic,DOM,country,2020,wind,1.07,5.483
+Dominican Republic,DOM,country,2020,solar,0.625,3.203
+Dominican Republic,DOM,country,2020,bioenergy,0.19,0.974
 Dominican Republic,DOM,country,2020,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2021,coal,5.76,26.878
-Dominican Republic,DOM,country,2021,gas,7.71,35.978
-Dominican Republic,DOM,country,2021,other_fossil,4.15,19.365
+Dominican Republic,DOM,country,2021,coal,5.76,26.88
+Dominican Republic,DOM,country,2021,gas,7.71,35.98
+Dominican Republic,DOM,country,2021,other_fossil,4.15,19.366
 Dominican Republic,DOM,country,2021,nuclear,0.0,0.0
 Dominican Republic,DOM,country,2021,hydro,1.5,7.0
 Dominican Republic,DOM,country,2021,wind,1.22,5.693
-Dominican Republic,DOM,country,2021,solar,0.85,3.966
+Dominican Republic,DOM,country,2021,solar,0.849,3.962
 Dominican Republic,DOM,country,2021,bioenergy,0.24,1.12
 Dominican Republic,DOM,country,2021,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2022,coal,7.16,32.296
-Dominican Republic,DOM,country,2022,gas,5.55,25.034
-Dominican Republic,DOM,country,2022,other_fossil,5.37,24.222
+Dominican Republic,DOM,country,2022,coal,7.16,32.432
+Dominican Republic,DOM,country,2022,gas,5.55,25.139
+Dominican Republic,DOM,country,2022,other_fossil,5.37,24.324
 Dominican Republic,DOM,country,2022,nuclear,0.0,0.0
-Dominican Republic,DOM,country,2022,hydro,1.47,6.631
-Dominican Republic,DOM,country,2022,wind,1.17,5.277
-Dominican Republic,DOM,country,2022,solar,1.24,5.593
-Dominican Republic,DOM,country,2022,bioenergy,0.21,0.947
+Dominican Republic,DOM,country,2022,hydro,1.47,6.659
+Dominican Republic,DOM,country,2022,wind,1.17,5.3
+Dominican Republic,DOM,country,2022,solar,1.147,5.195
+Dominican Republic,DOM,country,2022,bioenergy,0.21,0.951
 Dominican Republic,DOM,country,2022,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2023,coal,7.72,30.873
-Dominican Republic,DOM,country,2023,gas,7.3,29.193
-Dominican Republic,DOM,country,2023,other_fossil,5.3,21.195
+Dominican Republic,DOM,country,2023,coal,7.72,30.879
+Dominican Republic,DOM,country,2023,gas,7.3,29.199
+Dominican Republic,DOM,country,2023,other_fossil,5.3,21.199
 Dominican Republic,DOM,country,2023,nuclear,0.0,0.0
-Dominican Republic,DOM,country,2023,hydro,1.47,5.879
-Dominican Republic,DOM,country,2023,wind,1.2,4.799
-Dominican Republic,DOM,country,2023,solar,1.806,7.222
+Dominican Republic,DOM,country,2023,hydro,1.47,5.88
+Dominican Republic,DOM,country,2023,wind,1.2,4.8
+Dominican Republic,DOM,country,2023,solar,1.801,7.204
 Dominican Republic,DOM,country,2023,bioenergy,0.21,0.84
 Dominican Republic,DOM,country,2023,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2024,coal,7.2,28.546
-Dominican Republic,DOM,country,2024,gas,7.0,27.753
-Dominican Republic,DOM,country,2024,other_fossil,5.3,21.013
+Dominican Republic,DOM,country,2024,coal,7.2,28.517
+Dominican Republic,DOM,country,2024,gas,7.0,27.725
+Dominican Republic,DOM,country,2024,other_fossil,5.3,20.992
 Dominican Republic,DOM,country,2024,nuclear,0.0,0.0
-Dominican Republic,DOM,country,2024,hydro,1.47,5.828
-Dominican Republic,DOM,country,2024,wind,1.3,5.154
-Dominican Republic,DOM,country,2024,solar,2.742,10.871
-Dominican Republic,DOM,country,2024,bioenergy,0.21,0.833
+Dominican Republic,DOM,country,2024,hydro,1.47,5.822
+Dominican Republic,DOM,country,2024,wind,1.3,5.149
+Dominican Republic,DOM,country,2024,solar,2.768,10.963
+Dominican Republic,DOM,country,2024,bioenergy,0.21,0.832
 Dominican Republic,DOM,country,2024,other_renewables,0.0,0.0
-Dominican Republic,DOM,country,2025,coal,6.587,26.67
-Dominican Republic,DOM,country,2025,gas,6.056,24.52
-Dominican Republic,DOM,country,2025,other_fossil,4.611,18.669
+Dominican Republic,DOM,country,2025,coal,7.202,26.748
+Dominican Republic,DOM,country,2025,gas,6.286,23.346
+Dominican Republic,DOM,country,2025,other_fossil,5.785,21.485
 Dominican Republic,DOM,country,2025,nuclear,0.0,0.0
-Dominican Republic,DOM,country,2025,hydro,1.536,6.219
-Dominican Republic,DOM,country,2025,wind,1.408,5.701
-Dominican Republic,DOM,country,2025,solar,4.324,17.507
-Dominican Republic,DOM,country,2025,bioenergy,0.177,0.717
+Dominican Republic,DOM,country,2025,hydro,1.494,5.549
+Dominican Republic,DOM,country,2025,wind,1.432,5.318
+Dominican Republic,DOM,country,2025,solar,4.526,16.81
+Dominican Republic,DOM,country,2025,bioenergy,0.202,0.75
 Dominican Republic,DOM,country,2025,other_renewables,0.0,0.0
 Ecuador,ECU,country,2000,coal,0.0,0.0
 Ecuador,ECU,country,2000,gas,0.0,0.0
@@ -17689,7 +17689,7 @@ Ghana,GHA,country,2022,solar,0.38,1.621
 Ghana,GHA,country,2022,bioenergy,0.02,0.085
 Ghana,GHA,country,2022,other_renewables,0.0,0.0
 Ghana,GHA,country,2023,coal,0.0,0.0
-Ghana,GHA,country,2023,gas,14.39,58.43
+Ghana,GHA,country,2023,gas,14.39,58.429
 Ghana,GHA,country,2023,other_fossil,0.55,2.233
 Ghana,GHA,country,2023,nuclear,0.0,0.0
 Ghana,GHA,country,2023,hydro,9.19,37.315
@@ -17698,12 +17698,12 @@ Ghana,GHA,country,2023,solar,0.478,1.941
 Ghana,GHA,country,2023,bioenergy,0.02,0.081
 Ghana,GHA,country,2023,other_renewables,0.0,0.0
 Ghana,GHA,country,2024,coal,0.0,0.0
-Ghana,GHA,country,2024,gas,14.91,60.319
+Ghana,GHA,country,2024,gas,14.91,60.308
 Ghana,GHA,country,2024,other_fossil,0.57,2.306
 Ghana,GHA,country,2024,nuclear,0.0,0.0
-Ghana,GHA,country,2024,hydro,8.6,34.792
+Ghana,GHA,country,2024,hydro,8.6,34.786
 Ghana,GHA,country,2024,wind,0.0,0.0
-Ghana,GHA,country,2024,solar,0.619,2.504
+Ghana,GHA,country,2024,solar,0.623,2.52
 Ghana,GHA,country,2024,bioenergy,0.02,0.081
 Ghana,GHA,country,2024,other_renewables,0.0,0.0
 Greece,GRC,country,1990,coal,25.17,73.596
@@ -21830,13 +21830,13 @@ Iran,IRN,country,2024,hydro,18.873,4.758
 Iran,IRN,country,2024,wind,1.169,0.295
 Iran,IRN,country,2024,solar,1.848,0.466
 Iran,IRN,country,2024,bioenergy,0.034,0.009
-Iran,IRN,country,2025,coal,0.744,0.187
-Iran,IRN,country,2025,gas,292.204,73.293
-Iran,IRN,country,2025,other_fossil,84.977,21.315
-Iran,IRN,country,2025,nuclear,5.388,1.351
-Iran,IRN,country,2025,hydro,11.958,2.999
+Iran,IRN,country,2025,coal,0.744,0.186
+Iran,IRN,country,2025,gas,292.204,73.235
+Iran,IRN,country,2025,other_fossil,84.977,21.298
+Iran,IRN,country,2025,nuclear,5.388,1.35
+Iran,IRN,country,2025,hydro,11.958,2.997
 Iran,IRN,country,2025,wind,1.172,0.294
-Iran,IRN,country,2025,solar,2.203,0.553
+Iran,IRN,country,2025,solar,2.518,0.631
 Iran,IRN,country,2025,bioenergy,0.034,0.009
 Iraq,IRQ,country,2000,coal,0.0,0.0
 Iraq,IRQ,country,2000,gas,5.99,18.777
@@ -24917,12 +24917,12 @@ Kuwait,KWT,country,2024,solar,0.211,0.228
 Kuwait,KWT,country,2024,bioenergy,0.0,0.0
 Kuwait,KWT,country,2024,other_renewables,0.0,0.0
 Kuwait,KWT,country,2025,coal,0.0,0.0
-Kuwait,KWT,country,2025,gas,55.746,62.258
-Kuwait,KWT,country,2025,other_fossil,31.682,35.383
+Kuwait,KWT,country,2025,gas,55.816,62.289
+Kuwait,KWT,country,2025,other_fossil,31.682,35.356
 Kuwait,KWT,country,2025,nuclear,0.0,0.0
 Kuwait,KWT,country,2025,hydro,0.0,0.0
-Kuwait,KWT,country,2025,wind,1.86,2.077
-Kuwait,KWT,country,2025,solar,0.253,0.283
+Kuwait,KWT,country,2025,wind,1.86,2.076
+Kuwait,KWT,country,2025,solar,0.251,0.28
 Kuwait,KWT,country,2025,bioenergy,0.0,0.0
 Kuwait,KWT,country,2025,other_renewables,0.0,0.0
 Kyrgyzstan,KGZ,country,2000,coal,0.83,5.237
@@ -28227,7 +28227,7 @@ Malaysia,MYS,country,2025,gas,70.355,33.189
 Malaysia,MYS,country,2025,other_fossil,2.686,1.267
 Malaysia,MYS,country,2025,hydro,34.599,16.322
 Malaysia,MYS,country,2025,wind,0.0,0.0
-Malaysia,MYS,country,2025,solar,8.252,3.893
+Malaysia,MYS,country,2025,solar,8.251,3.892
 Malaysia,MYS,country,2025,bioenergy,1.701,0.802
 Maldives,MDV,country,2000,coal,0.0,0.0
 Maldives,MDV,country,2000,gas,0.0,0.0
@@ -30872,23 +30872,23 @@ Morocco,MAR,country,2014,wind,1.92,6.838
 Morocco,MAR,country,2014,solar,0.0,0.0
 Morocco,MAR,country,2014,bioenergy,0.01,0.036
 Morocco,MAR,country,2014,other_renewables,0.0,0.0
-Morocco,MAR,country,2015,coal,17.11,57.15
-Morocco,MAR,country,2015,gas,5.78,19.306
-Morocco,MAR,country,2015,other_fossil,2.21,7.382
+Morocco,MAR,country,2015,coal,17.11,57.205
+Morocco,MAR,country,2015,gas,5.78,19.325
+Morocco,MAR,country,2015,other_fossil,2.21,7.389
 Morocco,MAR,country,2015,nuclear,0.0,0.0
-Morocco,MAR,country,2015,hydro,2.28,7.616
-Morocco,MAR,country,2015,wind,2.52,8.417
-Morocco,MAR,country,2015,solar,0.029,0.097
+Morocco,MAR,country,2015,hydro,2.28,7.623
+Morocco,MAR,country,2015,wind,2.52,8.425
+Morocco,MAR,country,2015,solar,0.0,0.0
 Morocco,MAR,country,2015,bioenergy,0.01,0.033
 Morocco,MAR,country,2015,other_renewables,0.0,0.0
-Morocco,MAR,country,2016,coal,16.99,55.376
-Morocco,MAR,country,2016,gas,5.91,19.263
-Morocco,MAR,country,2016,other_fossil,2.88,9.387
+Morocco,MAR,country,2016,coal,16.99,55.037
+Morocco,MAR,country,2016,gas,5.91,19.145
+Morocco,MAR,country,2016,other_fossil,2.88,9.329
 Morocco,MAR,country,2016,nuclear,0.0,0.0
-Morocco,MAR,country,2016,hydro,1.66,5.411
-Morocco,MAR,country,2016,wind,3.02,9.843
-Morocco,MAR,country,2016,solar,0.211,0.688
-Morocco,MAR,country,2016,bioenergy,0.01,0.033
+Morocco,MAR,country,2016,hydro,1.66,5.377
+Morocco,MAR,country,2016,wind,3.02,9.783
+Morocco,MAR,country,2016,solar,0.4,1.296
+Morocco,MAR,country,2016,bioenergy,0.01,0.032
 Morocco,MAR,country,2016,other_renewables,0.0,0.0
 Morocco,MAR,country,2017,coal,17.55,54.881
 Morocco,MAR,country,2017,gas,5.84,18.262
@@ -34840,30 +34840,30 @@ Pakistan,PAK,country,2022,hydro,34.67,22.805
 Pakistan,PAK,country,2022,wind,4.34,2.855
 Pakistan,PAK,country,2022,solar,7.735,5.088
 Pakistan,PAK,country,2022,bioenergy,0.84,0.553
-Pakistan,PAK,country,2023,coal,22.28,15.04
-Pakistan,PAK,country,2023,gas,43.8,29.566
-Pakistan,PAK,country,2023,other_fossil,5.11,3.449
-Pakistan,PAK,country,2023,nuclear,22.73,15.343
-Pakistan,PAK,country,2023,hydro,37.99,25.644
-Pakistan,PAK,country,2023,wind,4.05,2.734
-Pakistan,PAK,country,2023,solar,11.482,7.751
-Pakistan,PAK,country,2023,bioenergy,0.7,0.473
-Pakistan,PAK,country,2024,coal,20.2,13.346
-Pakistan,PAK,country,2024,gas,42.27,27.929
-Pakistan,PAK,country,2024,other_fossil,3.26,2.154
-Pakistan,PAK,country,2024,nuclear,23.17,15.309
-Pakistan,PAK,country,2024,hydro,38.36,25.345
-Pakistan,PAK,country,2024,wind,3.17,2.094
-Pakistan,PAK,country,2024,solar,20.171,13.327
-Pakistan,PAK,country,2024,bioenergy,0.75,0.496
-Pakistan,PAK,country,2025,coal,24.75,14.501
-Pakistan,PAK,country,2025,gas,39.34,23.049
-Pakistan,PAK,country,2025,other_fossil,2.59,1.517
-Pakistan,PAK,country,2025,nuclear,24.0,14.061
-Pakistan,PAK,country,2025,hydro,39.44,23.107
-Pakistan,PAK,country,2025,wind,3.74,2.191
-Pakistan,PAK,country,2025,solar,36.222,21.222
-Pakistan,PAK,country,2025,bioenergy,0.6,0.352
+Pakistan,PAK,country,2023,coal,22.304,15.052
+Pakistan,PAK,country,2023,gas,43.821,29.573
+Pakistan,PAK,country,2023,other_fossil,5.122,3.457
+Pakistan,PAK,country,2023,nuclear,22.716,15.33
+Pakistan,PAK,country,2023,hydro,37.972,25.626
+Pakistan,PAK,country,2023,wind,4.05,2.733
+Pakistan,PAK,country,2023,solar,11.482,7.749
+Pakistan,PAK,country,2023,bioenergy,0.712,0.481
+Pakistan,PAK,country,2024,coal,20.204,13.356
+Pakistan,PAK,country,2024,gas,42.274,27.946
+Pakistan,PAK,country,2024,other_fossil,3.27,2.162
+Pakistan,PAK,country,2024,nuclear,23.148,15.302
+Pakistan,PAK,country,2024,hydro,38.319,25.331
+Pakistan,PAK,country,2024,wind,3.145,2.079
+Pakistan,PAK,country,2024,solar,20.171,13.334
+Pakistan,PAK,country,2024,bioenergy,0.74,0.489
+Pakistan,PAK,country,2025,coal,24.75,14.503
+Pakistan,PAK,country,2025,gas,39.353,23.06
+Pakistan,PAK,country,2025,other_fossil,2.597,1.522
+Pakistan,PAK,country,2025,nuclear,23.982,14.053
+Pakistan,PAK,country,2025,hydro,39.418,23.098
+Pakistan,PAK,country,2025,wind,3.743,2.193
+Pakistan,PAK,country,2025,solar,36.222,21.225
+Pakistan,PAK,country,2025,bioenergy,0.591,0.346
 Palestine (State of),PSE,country,2000,coal,0.0,0.0
 Palestine (State of),PSE,country,2000,gas,0.0,0.0
 Palestine (State of),PSE,country,2000,other_fossil,0.03,100.0
@@ -51129,23 +51129,23 @@ Africa,,region,2014,wind,5.168,0.673
 Africa,,region,2014,solar,1.86,0.242
 Africa,,region,2014,bioenergy,2.82,0.367
 Africa,,region,2014,other_renewables,3.21,0.418
-Africa,,region,2015,coal,254.69,32.233
-Africa,,region,2015,gas,289.107,36.589
+Africa,,region,2015,coal,254.69,32.234
+Africa,,region,2015,gas,289.107,36.59
 Africa,,region,2015,other_fossil,91.98,11.641
 Africa,,region,2015,nuclear,12.24,1.549
 Africa,,region,2015,hydro,122.393,15.49
 Africa,,region,2015,wind,8.985,1.137
-Africa,,region,2015,solar,3.283,0.415
+Africa,,region,2015,solar,3.254,0.412
 Africa,,region,2015,bioenergy,3.0,0.38
 Africa,,region,2015,other_renewables,4.48,0.567
-Africa,,region,2016,coal,256.68,31.858
-Africa,,region,2016,gas,309.094,38.363
-Africa,,region,2016,other_fossil,80.35,9.973
+Africa,,region,2016,coal,256.68,31.85
+Africa,,region,2016,gas,309.094,38.354
+Africa,,region,2016,other_fossil,80.35,9.97
 Africa,,region,2016,nuclear,15.03,1.865
-Africa,,region,2016,hydro,120.818,14.995
+Africa,,region,2016,hydro,120.818,14.992
 Africa,,region,2016,wind,11.207,1.391
-Africa,,region,2016,solar,4.538,0.563
-Africa,,region,2016,bioenergy,3.3,0.41
+Africa,,region,2016,solar,4.727,0.587
+Africa,,region,2016,bioenergy,3.3,0.409
 Africa,,region,2016,other_renewables,4.69,0.582
 Africa,,region,2017,coal,257.12,31.135
 Africa,,region,2017,gas,324.699,39.318
@@ -51207,25 +51207,25 @@ Africa,,region,2023,other_fossil,64.872,6.917
 Africa,,region,2023,nuclear,8.1,0.864
 Africa,,region,2023,hydro,160.492,17.111
 Africa,,region,2023,wind,27.719,2.955
-Africa,,region,2023,solar,36.893,3.933
+Africa,,region,2023,solar,36.894,3.934
 Africa,,region,2023,bioenergy,3.95,0.421
 Africa,,region,2023,other_renewables,6.06,0.646
 Africa,,region,2024,coal,245.497,25.182
-Africa,,region,2024,gas,400.717,41.104
+Africa,,region,2024,gas,400.717,41.103
 Africa,,region,2024,other_fossil,69.608,7.14
 Africa,,region,2024,nuclear,7.8,0.8
 Africa,,region,2024,hydro,166.618,17.091
 Africa,,region,2024,wind,28.37,2.91
-Africa,,region,2024,solar,46.147,4.734
+Africa,,region,2024,solar,46.151,4.734
 Africa,,region,2024,bioenergy,4.109,0.421
 Africa,,region,2024,other_renewables,6.03,0.619
 Africa,,region,2025,coal,238.389,23.662
 Africa,,region,2025,gas,406.219,40.32
 Africa,,region,2025,other_fossil,71.575,7.104
 Africa,,region,2025,nuclear,10.21,1.013
-Africa,,region,2025,hydro,181.474,18.013
+Africa,,region,2025,hydro,181.474,18.012
 Africa,,region,2025,wind,32.454,3.221
-Africa,,region,2025,solar,56.432,5.601
+Africa,,region,2025,solar,56.449,5.603
 Africa,,region,2025,bioenergy,4.255,0.422
 Africa,,region,2025,other_renewables,6.472,0.642
 ASEAN,,region,2000,coal,108.301,25.466
@@ -51459,7 +51459,7 @@ ASEAN,,region,2025,other_fossil,23.919,1.533
 ASEAN,,region,2025,nuclear,0.0,0.0
 ASEAN,,region,2025,hydro,248.529,15.924
 ASEAN,,region,2025,wind,20.064,1.286
-ASEAN,,region,2025,solar,69.084,4.426
+ASEAN,,region,2025,solar,69.083,4.426
 ASEAN,,region,2025,bioenergy,56.662,3.631
 ASEAN,,region,2025,other_renewables,27.847,1.784
 Asia,,region,2000,coal,2071.128,48.781
@@ -51669,32 +51669,32 @@ Asia,,region,2022,wind,870.712,5.966
 Asia,,region,2022,solar,721.179,4.942
 Asia,,region,2022,bioenergy,242.856,1.664
 Asia,,region,2022,other_renewables,27.146,0.186
-Asia,,region,2023,coal,8671.452,56.462
-Asia,,region,2023,gas,1655.469,10.779
-Asia,,region,2023,other_fossil,198.74,1.294
-Asia,,region,2023,nuclear,783.921,5.104
-Asia,,region,2023,hydro,1823.479,11.873
+Asia,,region,2023,coal,8671.476,56.462
+Asia,,region,2023,gas,1655.49,10.779
+Asia,,region,2023,other_fossil,198.752,1.294
+Asia,,region,2023,nuclear,783.907,5.104
+Asia,,region,2023,hydro,1823.461,11.873
 Asia,,region,2023,wind,1014.389,6.605
 Asia,,region,2023,solar,920.773,5.995
-Asia,,region,2023,bioenergy,262.298,1.708
+Asia,,region,2023,bioenergy,262.31,1.708
 Asia,,region,2023,other_renewables,27.414,0.179
-Asia,,region,2024,coal,8859.375,54.571
-Asia,,region,2024,gas,1712.594,10.549
-Asia,,region,2024,other_fossil,187.453,1.155
-Asia,,region,2024,nuclear,817.194,5.034
-Asia,,region,2024,hydro,1991.493,12.267
-Asia,,region,2024,wind,1132.944,6.979
+Asia,,region,2024,coal,8859.379,54.571
+Asia,,region,2024,gas,1712.598,10.549
+Asia,,region,2024,other_fossil,187.463,1.155
+Asia,,region,2024,nuclear,817.172,5.034
+Asia,,region,2024,hydro,1991.452,12.267
+Asia,,region,2024,wind,1132.919,6.978
 Asia,,region,2024,solar,1234.297,7.603
-Asia,,region,2024,bioenergy,272.066,1.676
+Asia,,region,2024,bioenergy,272.056,1.676
 Asia,,region,2024,other_renewables,27.242,0.168
 Asia,,region,2025,coal,8757.274,52.019
-Asia,,region,2025,gas,1696.875,10.08
-Asia,,region,2025,other_fossil,191.735,1.139
-Asia,,region,2025,nuclear,847.701,5.035
-Asia,,region,2025,hydro,2059.603,12.234
-Asia,,region,2025,wind,1294.707,7.691
-Asia,,region,2025,solar,1668.419,9.911
-Asia,,region,2025,bioenergy,290.424,1.725
+Asia,,region,2025,gas,1696.888,10.08
+Asia,,region,2025,other_fossil,191.742,1.139
+Asia,,region,2025,nuclear,847.683,5.035
+Asia,,region,2025,hydro,2059.581,12.234
+Asia,,region,2025,wind,1294.71,7.691
+Asia,,region,2025,solar,1668.418,9.911
+Asia,,region,2025,bioenergy,290.416,1.725
 Asia,,region,2025,other_renewables,27.887,0.166
 AU,,region,2000,coal,210.91,48.011
 AU,,region,2000,gas,91.848,20.908
@@ -51831,22 +51831,22 @@ AU,,region,2014,wind,5.148,0.673
 AU,,region,2014,solar,1.62,0.212
 AU,,region,2014,bioenergy,2.56,0.335
 AU,,region,2014,other_renewables,3.21,0.419
-AU,,region,2015,coal,253.52,32.203
-AU,,region,2015,gas,289.107,36.724
-AU,,region,2015,other_fossil,91.29,11.596
+AU,,region,2015,coal,253.52,32.205
+AU,,region,2015,gas,289.107,36.725
+AU,,region,2015,other_fossil,91.29,11.597
 AU,,region,2015,nuclear,12.24,1.555
-AU,,region,2015,hydro,121.893,15.483
+AU,,region,2015,hydro,121.893,15.484
 AU,,region,2015,wind,8.965,1.139
-AU,,region,2015,solar,3.043,0.387
+AU,,region,2015,solar,3.014,0.383
 AU,,region,2015,bioenergy,2.71,0.344
 AU,,region,2015,other_renewables,4.48,0.569
-AU,,region,2016,coal,255.54,31.833
-AU,,region,2016,gas,309.094,38.504
-AU,,region,2016,other_fossil,79.54,9.908
+AU,,region,2016,coal,255.54,31.825
+AU,,region,2016,gas,309.094,38.495
+AU,,region,2016,other_fossil,79.54,9.906
 AU,,region,2016,nuclear,15.03,1.872
-AU,,region,2016,hydro,120.357,14.993
-AU,,region,2016,wind,11.187,1.394
-AU,,region,2016,solar,4.278,0.533
+AU,,region,2016,hydro,120.357,14.989
+AU,,region,2016,wind,11.187,1.393
+AU,,region,2016,solar,4.467,0.556
 AU,,region,2016,bioenergy,3.04,0.379
 AU,,region,2016,other_renewables,4.69,0.584
 AU,,region,2017,coal,255.98,31.11
@@ -51918,16 +51918,16 @@ AU,,region,2024,other_fossil,68.75,7.075
 AU,,region,2024,nuclear,7.8,0.803
 AU,,region,2024,hydro,166.228,17.106
 AU,,region,2024,wind,28.347,2.917
-AU,,region,2024,solar,45.715,4.704
+AU,,region,2024,solar,45.719,4.705
 AU,,region,2024,bioenergy,2.92,0.3
 AU,,region,2024,other_renewables,6.03,0.621
 AU,,region,2025,coal,238.159,23.713
-AU,,region,2025,gas,406.219,40.447
+AU,,region,2025,gas,406.219,40.446
 AU,,region,2025,other_fossil,70.785,7.048
 AU,,region,2025,nuclear,10.21,1.017
 AU,,region,2025,hydro,181.084,18.03
 AU,,region,2025,wind,32.424,3.228
-AU,,region,2025,solar,55.97,5.573
+AU,,region,2025,solar,55.987,5.574
 AU,,region,2025,bioenergy,3.003,0.299
 AU,,region,2025,other_renewables,6.472,0.644
 EU,,region,2000,coal,800.33,30.522
@@ -52149,20 +52149,20 @@ EU,,region,2023,other_renewables,6.72,0.248
 EU,,region,2024,coal,271.83,9.807
 EU,,region,2024,gas,431.23,15.558
 EU,,region,2024,other_fossil,89.11,3.215
-EU,,region,2024,nuclear,649.55,23.434
+EU,,region,2024,nuclear,649.55,23.435
 EU,,region,2024,hydro,369.68,13.337
-EU,,region,2024,wind,489.551,17.662
+EU,,region,2024,wind,489.52,17.661
 EU,,region,2024,solar,307.308,11.087
 EU,,region,2024,bioenergy,156.85,5.659
 EU,,region,2024,other_renewables,6.68,0.241
-EU,,region,2025,coal,259.205,9.258
-EU,,region,2025,gas,466.937,16.677
-EU,,region,2025,other_fossil,87.417,3.122
-EU,,region,2025,nuclear,652.009,23.287
-EU,,region,2025,hydro,325.261,11.617
-EU,,region,2025,wind,479.71,17.133
-EU,,region,2025,solar,366.392,13.086
-EU,,region,2025,bioenergy,155.814,5.565
+EU,,region,2025,coal,259.132,9.263
+EU,,region,2025,gas,467.231,16.702
+EU,,region,2025,other_fossil,86.789,3.102
+EU,,region,2025,nuclear,652.009,23.307
+EU,,region,2025,hydro,325.258,11.627
+EU,,region,2025,wind,478.484,17.104
+EU,,region,2025,solar,366.328,13.095
+EU,,region,2025,bioenergy,155.084,5.544
 EU,,region,2025,other_renewables,7.112,0.254
 Europe,,region,2000,coal,1220.855,27.262
 Europe,,region,2000,gas,953.982,21.303
@@ -52380,23 +52380,23 @@ Europe,,region,2023,wind,617.297,12.393
 Europe,,region,2023,solar,301.417,6.051
 Europe,,region,2023,bioenergy,203.249,4.08
 Europe,,region,2023,other_renewables,23.59,0.474
-Europe,,region,2024,coal,664.024,13.036
+Europe,,region,2024,coal,664.024,13.037
 Europe,,region,2024,gas,1179.585,23.158
 Europe,,region,2024,other_fossil,120.96,2.375
-Europe,,region,2024,nuclear,998.575,19.604
+Europe,,region,2024,nuclear,998.575,19.605
 Europe,,region,2024,hydro,899.019,17.65
-Europe,,region,2024,wind,632.211,12.412
+Europe,,region,2024,wind,632.18,12.411
 Europe,,region,2024,solar,366.231,7.19
 Europe,,region,2024,bioenergy,209.507,4.113
 Europe,,region,2024,other_renewables,23.49,0.461
-Europe,,region,2025,coal,654.317,12.795
-Europe,,region,2025,gas,1223.133,23.918
-Europe,,region,2025,other_fossil,118.471,2.317
-Europe,,region,2025,nuclear,996.413,19.484
-Europe,,region,2025,hydro,817.526,15.986
-Europe,,region,2025,wind,626.698,12.255
-Europe,,region,2025,solar,443.988,8.682
-Europe,,region,2025,bioenergy,209.224,4.091
+Europe,,region,2025,coal,654.241,12.799
+Europe,,region,2025,gas,1223.426,23.935
+Europe,,region,2025,other_fossil,117.843,2.305
+Europe,,region,2025,nuclear,996.413,19.494
+Europe,,region,2025,hydro,817.523,15.994
+Europe,,region,2025,wind,625.471,12.237
+Europe,,region,2025,solar,443.923,8.685
+Europe,,region,2025,bioenergy,208.494,4.079
 Europe,,region,2025,other_renewables,24.166,0.473
 G20,,region,2000,coal,5494.57,42.018
 G20,,region,2000,gas,2101.225,16.069
@@ -52619,18 +52619,18 @@ G20,,region,2024,gas,4839.075,18.504
 G20,,region,2024,other_fossil,505.397,1.933
 G20,,region,2024,nuclear,2598.247,9.935
 G20,,region,2024,hydro,3371.839,12.893
-G20,,region,2024,wind,2397.333,9.167
+G20,,region,2024,wind,2397.302,9.167
 G20,,region,2024,solar,1972.133,7.541
 G20,,region,2024,bioenergy,571.098,2.184
 G20,,region,2024,other_renewables,51.171,0.196
-G20,,region,2025,coal,9805.64,36.433
-G20,,region,2025,gas,4841.593,17.989
-G20,,region,2025,other_fossil,491.69,1.827
-G20,,region,2025,nuclear,2641.292,9.814
-G20,,region,2025,hydro,3328.642,12.368
-G20,,region,2025,wind,2584.048,9.601
-G20,,region,2025,solar,2573.407,9.561
-G20,,region,2025,bioenergy,594.874,2.21
+G20,,region,2025,coal,9805.567,36.436
+G20,,region,2025,gas,4841.887,17.992
+G20,,region,2025,other_fossil,491.062,1.825
+G20,,region,2025,nuclear,2641.292,9.815
+G20,,region,2025,hydro,3328.639,12.369
+G20,,region,2025,wind,2582.821,9.597
+G20,,region,2025,solar,2573.342,9.562
+G20,,region,2025,bioenergy,594.145,2.208
 G20,,region,2025,other_renewables,53.211,0.198
 G7,,region,2000,coal,2790.655,38.47
 G7,,region,2000,gas,1219.462,16.811
@@ -52989,16 +52989,16 @@ Latin America and Caribbean,,region,2013,other_fossil,192.539,12.139
 Latin America and Caribbean,,region,2013,nuclear,33.354,2.103
 Latin America and Caribbean,,region,2013,hydro,735.852,46.395
 Latin America and Caribbean,,region,2013,wind,14.356,0.905
-Latin America and Caribbean,,region,2013,solar,0.746,0.047
+Latin America and Caribbean,,region,2013,solar,0.736,0.046
 Latin America and Caribbean,,region,2013,bioenergy,65.162,4.108
 Latin America and Caribbean,,region,2013,other_renewables,4.07,0.257
 Latin America and Caribbean,,region,2014,coal,107.713,6.797
-Latin America and Caribbean,,region,2014,gas,454.953,28.709
+Latin America and Caribbean,,region,2014,gas,454.953,28.71
 Latin America and Caribbean,,region,2014,other_fossil,183.27,11.565
 Latin America and Caribbean,,region,2014,nuclear,30.979,1.955
 Latin America and Caribbean,,region,2014,hydro,705.096,44.495
 Latin America and Caribbean,,region,2014,wind,25.021,1.579
-Latin America and Caribbean,,region,2014,solar,1.453,0.092
+Latin America and Caribbean,,region,2014,solar,1.433,0.09
 Latin America and Caribbean,,region,2014,bioenergy,72.085,4.549
 Latin America and Caribbean,,region,2014,other_renewables,4.11,0.259
 Latin America and Caribbean,,region,2015,coal,112.122,6.902
@@ -53007,7 +53007,7 @@ Latin America and Caribbean,,region,2015,other_fossil,184.625,11.366
 Latin America and Caribbean,,region,2015,nuclear,33.845,2.084
 Latin America and Caribbean,,region,2015,hydro,697.723,42.952
 Latin America and Caribbean,,region,2015,wind,40.291,2.48
-Latin America and Caribbean,,region,2015,solar,3.08,0.19
+Latin America and Caribbean,,region,2015,solar,3.078,0.189
 Latin America and Caribbean,,region,2015,bioenergy,76.35,4.7
 Latin America and Caribbean,,region,2015,other_renewables,3.95,0.243
 Latin America and Caribbean,,region,2016,coal,113.345,6.932
@@ -53015,9 +53015,9 @@ Latin America and Caribbean,,region,2016,gas,459.493,28.1
 Latin America and Caribbean,,region,2016,other_fossil,168.261,10.29
 Latin America and Caribbean,,region,2016,nuclear,35.114,2.147
 Latin America and Caribbean,,region,2016,hydro,715.408,43.751
-Latin America and Caribbean,,region,2016,wind,55.719,3.407
-Latin America and Caribbean,,region,2016,solar,5.242,0.321
-Latin America and Caribbean,,region,2016,bioenergy,78.546,4.803
+Latin America and Caribbean,,region,2016,wind,55.719,3.408
+Latin America and Caribbean,,region,2016,solar,5.232,0.32
+Latin America and Caribbean,,region,2016,bioenergy,78.546,4.804
 Latin America and Caribbean,,region,2016,other_renewables,4.06,0.248
 Latin America and Caribbean,,region,2017,coal,98.669,6.044
 Latin America and Caribbean,,region,2017,gas,464.776,28.472
@@ -53025,34 +53025,34 @@ Latin America and Caribbean,,region,2017,other_fossil,151.785,9.298
 Latin America and Caribbean,,region,2017,nuclear,32.706,2.004
 Latin America and Caribbean,,region,2017,hydro,726.101,44.481
 Latin America and Caribbean,,region,2017,wind,66.324,4.063
-Latin America and Caribbean,,region,2017,solar,8.764,0.537
-Latin America and Caribbean,,region,2017,bioenergy,79.261,4.855
+Latin America and Caribbean,,region,2017,solar,8.747,0.536
+Latin America and Caribbean,,region,2017,bioenergy,79.261,4.856
 Latin America and Caribbean,,region,2017,other_renewables,4.01,0.246
-Latin America and Caribbean,,region,2018,coal,97.056,5.85
+Latin America and Caribbean,,region,2018,coal,97.056,5.851
 Latin America and Caribbean,,region,2018,gas,463.889,27.963
 Latin America and Caribbean,,region,2018,other_fossil,139.946,8.436
 Latin America and Caribbean,,region,2018,nuclear,36.101,2.176
 Latin America and Caribbean,,region,2018,hydro,743.405,44.812
 Latin America and Caribbean,,region,2018,wind,78.062,4.706
-Latin America and Caribbean,,region,2018,solar,16.206,0.977
+Latin America and Caribbean,,region,2018,solar,16.187,0.976
 Latin America and Caribbean,,region,2018,bioenergy,80.031,4.824
 Latin America and Caribbean,,region,2018,other_renewables,4.25,0.256
 Latin America and Caribbean,,region,2019,coal,95.16,5.647
-Latin America and Caribbean,,region,2019,gas,494.454,29.343
+Latin America and Caribbean,,region,2019,gas,494.454,29.342
 Latin America and Caribbean,,region,2019,other_fossil,132.612,7.87
 Latin America and Caribbean,,region,2019,nuclear,35.761,2.122
 Latin America and Caribbean,,region,2019,hydro,715.837,42.48
 Latin America and Caribbean,,region,2019,wind,95.347,5.658
-Latin America and Caribbean,,region,2019,solar,29.898,1.774
+Latin America and Caribbean,,region,2019,solar,29.924,1.776
 Latin America and Caribbean,,region,2019,bioenergy,81.35,4.828
 Latin America and Caribbean,,region,2019,other_renewables,4.69,0.278
 Latin America and Caribbean,,region,2020,coal,81.05,4.86
 Latin America and Caribbean,,region,2020,gas,485.352,29.104
 Latin America and Caribbean,,region,2020,other_fossil,108.424,6.502
 Latin America and Caribbean,,region,2020,nuclear,35.241,2.113
-Latin America and Caribbean,,region,2020,hydro,718.432,43.081
-Latin America and Caribbean,,region,2020,wind,104.77,6.283
-Latin America and Caribbean,,region,2020,solar,43.112,2.585
+Latin America and Caribbean,,region,2020,hydro,718.432,43.08
+Latin America and Caribbean,,region,2020,wind,104.77,6.282
+Latin America and Caribbean,,region,2020,solar,43.138,2.587
 Latin America and Caribbean,,region,2020,bioenergy,86.236,5.171
 Latin America and Caribbean,,region,2020,other_renewables,5.02,0.301
 Latin America and Caribbean,,region,2021,coal,79.778,4.603
@@ -53061,16 +53061,16 @@ Latin America and Caribbean,,region,2021,other_fossil,132.752,7.66
 Latin America and Caribbean,,region,2021,nuclear,36.797,2.123
 Latin America and Caribbean,,region,2021,hydro,703.579,40.599
 Latin America and Caribbean,,region,2021,wind,127.167,7.338
-Latin America and Caribbean,,region,2021,solar,59.321,3.423
+Latin America and Caribbean,,region,2021,solar,59.32,3.423
 Latin America and Caribbean,,region,2021,bioenergy,84.765,4.891
 Latin America and Caribbean,,region,2021,other_renewables,4.96,0.286
 Latin America and Caribbean,,region,2022,coal,70.921,4.026
-Latin America and Caribbean,,region,2022,gas,452.44,25.682
+Latin America and Caribbean,,region,2022,gas,452.44,25.683
 Latin America and Caribbean,,region,2022,other_fossil,128.52,7.295
 Latin America and Caribbean,,region,2022,nuclear,32.878,1.866
-Latin America and Caribbean,,region,2022,hydro,771.559,43.796
+Latin America and Caribbean,,region,2022,hydro,771.559,43.798
 Latin America and Caribbean,,region,2022,wind,138.119,7.84
-Latin America and Caribbean,,region,2022,solar,79.561,4.516
+Latin America and Caribbean,,region,2022,solar,79.468,4.511
 Latin America and Caribbean,,region,2022,bioenergy,82.733,4.696
 Latin America and Caribbean,,region,2022,other_renewables,5.0,0.284
 Latin America and Caribbean,,region,2023,coal,68.332,3.747
@@ -53079,26 +53079,26 @@ Latin America and Caribbean,,region,2023,other_fossil,127.81,7.008
 Latin America and Caribbean,,region,2023,nuclear,35.853,1.966
 Latin America and Caribbean,,region,2023,hydro,765.58,41.977
 Latin America and Caribbean,,region,2023,wind,154.321,8.462
-Latin America and Caribbean,,region,2023,solar,107.982,5.921
+Latin America and Caribbean,,region,2023,solar,107.976,5.92
 Latin America and Caribbean,,region,2023,bioenergy,84.075,4.61
 Latin America and Caribbean,,region,2023,other_renewables,5.06,0.277
 Latin America and Caribbean,,region,2024,coal,67.552,3.603
 Latin America and Caribbean,,region,2024,gas,504.12,26.885
 Latin America and Caribbean,,region,2024,other_fossil,103.32,5.51
 Latin America and Caribbean,,region,2024,nuclear,38.523,2.054
-Latin America and Caribbean,,region,2024,hydro,759.823,40.522
+Latin America and Caribbean,,region,2024,hydro,759.823,40.521
 Latin America and Caribbean,,region,2024,wind,168.705,8.997
-Latin America and Caribbean,,region,2024,solar,138.446,7.383
+Latin America and Caribbean,,region,2024,solar,138.472,7.385
 Latin America and Caribbean,,region,2024,bioenergy,89.472,4.772
 Latin America and Caribbean,,region,2024,other_renewables,5.138,0.274
-Latin America and Caribbean,,region,2025,coal,63.703,3.352
-Latin America and Caribbean,,region,2025,gas,507.568,26.707
-Latin America and Caribbean,,region,2025,other_fossil,93.196,4.904
-Latin America and Caribbean,,region,2025,nuclear,36.663,1.929
-Latin America and Caribbean,,region,2025,hydro,755.258,39.74
-Latin America and Caribbean,,region,2025,wind,182.151,9.584
-Latin America and Caribbean,,region,2025,solar,167.047,8.79
-Latin America and Caribbean,,region,2025,bioenergy,90.042,4.738
+Latin America and Caribbean,,region,2025,coal,64.318,3.38
+Latin America and Caribbean,,region,2025,gas,507.798,26.688
+Latin America and Caribbean,,region,2025,other_fossil,94.369,4.96
+Latin America and Caribbean,,region,2025,nuclear,36.663,1.927
+Latin America and Caribbean,,region,2025,hydro,755.216,39.691
+Latin America and Caribbean,,region,2025,wind,182.175,9.574
+Latin America and Caribbean,,region,2025,solar,167.249,8.79
+Latin America and Caribbean,,region,2025,bioenergy,90.067,4.734
 Latin America and Caribbean,,region,2025,other_renewables,4.889,0.257
 MENA,,region,2000,coal,39.104,6.258
 MENA,,region,2000,gas,322.077,51.543
@@ -53236,21 +53236,21 @@ MENA,,region,2014,solar,1.555,0.11
 MENA,,region,2014,bioenergy,0.377,0.027
 MENA,,region,2014,other_renewables,0.0,0.0
 MENA,,region,2015,coal,46.732,3.16
-MENA,,region,2015,gas,958.125,64.795
-MENA,,region,2015,other_fossil,421.239,28.487
+MENA,,region,2015,gas,958.125,64.797
+MENA,,region,2015,other_fossil,421.239,28.488
 MENA,,region,2015,nuclear,3.495,0.236
 MENA,,region,2015,hydro,41.456,2.804
 MENA,,region,2015,wind,5.277,0.357
-MENA,,region,2015,solar,2.005,0.136
+MENA,,region,2015,solar,1.976,0.134
 MENA,,region,2015,bioenergy,0.366,0.025
 MENA,,region,2015,other_renewables,0.0,0.0
 MENA,,region,2016,coal,41.638,2.744
-MENA,,region,2016,gas,1034.474,68.175
-MENA,,region,2016,other_fossil,380.886,25.102
+MENA,,region,2016,gas,1034.474,68.167
+MENA,,region,2016,other_fossil,380.886,25.098
 MENA,,region,2016,nuclear,6.474,0.427
 MENA,,region,2016,hydro,43.45,2.863
 MENA,,region,2016,wind,6.633,0.437
-MENA,,region,2016,solar,3.411,0.225
+MENA,,region,2016,solar,3.6,0.237
 MENA,,region,2016,bioenergy,0.412,0.027
 MENA,,region,2016,other_renewables,0.0,0.0
 MENA,,region,2017,coal,40.269,2.496
@@ -53325,13 +53325,13 @@ MENA,,region,2024,wind,21.001,1.039
 MENA,,region,2024,solar,69.548,3.441
 MENA,,region,2024,bioenergy,1.165,0.058
 MENA,,region,2024,other_renewables,0.0,0.0
-MENA,,region,2025,coal,31.084,1.502
-MENA,,region,2025,gas,1425.303,68.852
-MENA,,region,2025,other_fossil,402.306,19.434
-MENA,,region,2025,nuclear,44.441,2.147
+MENA,,region,2025,coal,31.084,1.501
+MENA,,region,2025,gas,1425.344,68.841
+MENA,,region,2025,other_fossil,402.306,19.431
+MENA,,region,2025,nuclear,44.441,2.146
 MENA,,region,2025,hydro,42.936,2.074
 MENA,,region,2025,wind,24.299,1.174
-MENA,,region,2025,solar,98.437,4.755
+MENA,,region,2025,solar,98.784,4.771
 MENA,,region,2025,bioenergy,1.288,0.062
 MENA,,region,2025,other_renewables,0.0,0.0
 Middle East,,region,2000,coal,29.704,6.15
@@ -53560,12 +53560,12 @@ Middle East,,region,2024,solar,55.069,3.512
 Middle East,,region,2024,bioenergy,1.015,0.065
 Middle East,,region,2024,other_renewables,0.0,0.0
 Middle East,,region,2025,coal,3.544,0.221
-Middle East,,region,2025,gas,1090.086,67.948
-Middle East,,region,2025,other_fossil,362.08,22.569
-Middle East,,region,2025,nuclear,44.441,2.77
+Middle East,,region,2025,gas,1090.127,67.934
+Middle East,,region,2025,other_fossil,362.08,22.564
+Middle East,,region,2025,nuclear,44.441,2.769
 Middle East,,region,2025,hydro,15.436,0.962
 Middle East,,region,2025,wind,7.162,0.446
-Middle East,,region,2025,solar,80.409,5.012
+Middle East,,region,2025,solar,80.757,5.033
 Middle East,,region,2025,bioenergy,1.138,0.071
 Middle East,,region,2025,other_renewables,0.0,0.0
 North America,,region,2000,coal,2082.504,47.263
@@ -54253,22 +54253,22 @@ OECD,,region,2023,solar,757.516,6.927
 OECD,,region,2023,bioenergy,330.27,3.02
 OECD,,region,2023,other_renewables,51.72,0.473
 OECD,,region,2024,coal,1739.032,15.528
-OECD,,region,2024,gas,3502.182,31.27
+OECD,,region,2024,gas,3502.182,31.271
 OECD,,region,2024,other_fossil,189.445,1.692
 OECD,,region,2024,nuclear,1840.302,16.432
 OECD,,region,2024,hydro,1435.708,12.819
-OECD,,region,2024,wind,1197.816,10.695
+OECD,,region,2024,wind,1197.786,10.695
 OECD,,region,2024,solar,901.654,8.051
 OECD,,region,2024,bioenergy,341.508,3.049
 OECD,,region,2024,other_renewables,51.99,0.464
-OECD,,region,2025,coal,1800.825,15.782
-OECD,,region,2025,gas,3485.103,30.542
-OECD,,region,2025,other_fossil,188.663,1.653
-OECD,,region,2025,nuclear,1841.218,16.136
-OECD,,region,2025,hydro,1385.057,12.138
-OECD,,region,2025,wind,1221.491,10.705
-OECD,,region,2025,solar,1090.701,9.558
-OECD,,region,2025,bioenergy,344.407,3.018
+OECD,,region,2025,coal,1800.752,15.784
+OECD,,region,2025,gas,3485.396,30.551
+OECD,,region,2025,other_fossil,188.035,1.648
+OECD,,region,2025,nuclear,1841.218,16.139
+OECD,,region,2025,hydro,1385.054,12.141
+OECD,,region,2025,wind,1220.265,10.696
+OECD,,region,2025,solar,1090.636,9.56
+OECD,,region,2025,bioenergy,343.677,3.012
 OECD,,region,2025,other_renewables,53.416,0.468
 World,,region,2000,coal,5841.097,38.114
 World,,region,2000,gas,2747.108,17.925
@@ -54387,13 +54387,13 @@ World,,region,2012,wind,529.309,2.344
 World,,region,2012,solar,96.997,0.429
 World,,region,2012,bioenergy,374.306,1.657
 World,,region,2012,other_renewables,62.844,0.278
-World,,region,2013,coal,9499.631,40.882
+World,,region,2013,coal,9499.631,40.883
 World,,region,2013,gas,5073.559,21.835
 World,,region,2013,other_fossil,1181.275,5.084
 World,,region,2013,nuclear,2448.413,10.537
 World,,region,2013,hydro,3798.707,16.348
 World,,region,2013,wind,634.25,2.73
-World,,region,2013,solar,131.802,0.567
+World,,region,2013,solar,131.792,0.567
 World,,region,2013,bioenergy,404.463,1.741
 World,,region,2013,other_renewables,64.324,0.277
 World,,region,2014,coal,9658.865,40.576
@@ -54402,7 +54402,7 @@ World,,region,2014,other_fossil,1129.216,4.744
 World,,region,2014,nuclear,2499.12,10.499
 World,,region,2014,hydro,3877.625,16.289
 World,,region,2014,wind,706.248,2.967
-World,,region,2014,solar,197.797,0.831
+World,,region,2014,solar,197.777,0.831
 World,,region,2014,bioenergy,437.068,1.836
 World,,region,2014,other_renewables,69.526,0.292
 World,,region,2015,coal,9335.697,38.796
@@ -54411,7 +54411,7 @@ World,,region,2015,other_fossil,1121.391,4.66
 World,,region,2015,nuclear,2533.425,10.528
 World,,region,2015,hydro,3889.707,16.164
 World,,region,2015,wind,829.843,3.449
-World,,region,2015,solar,256.124,1.064
+World,,region,2015,solar,256.095,1.064
 World,,region,2015,bioenergy,470.811,1.957
 World,,region,2015,other_renewables,73.078,0.304
 World,,region,2016,coal,9379.257,37.913
@@ -54420,7 +54420,7 @@ World,,region,2016,other_fossil,1061.739,4.292
 World,,region,2016,nuclear,2571.467,10.394
 World,,region,2016,hydro,4022.89,16.261
 World,,region,2016,wind,960.592,3.883
-World,,region,2016,solar,327.318,1.323
+World,,region,2016,solar,327.496,1.324
 World,,region,2016,bioenergy,482.47,1.95
 World,,region,2016,other_renewables,75.869,0.307
 World,,region,2017,coal,9714.408,38.116
@@ -54429,7 +54429,7 @@ World,,region,2017,other_fossil,969.803,3.805
 World,,region,2017,nuclear,2594.22,10.179
 World,,region,2017,hydro,4061.448,15.936
 World,,region,2017,wind,1139.391,4.471
-World,,region,2017,solar,444.25,1.743
+World,,region,2017,solar,444.232,1.743
 World,,region,2017,bioenergy,501.433,1.967
 World,,region,2017,other_renewables,78.819,0.309
 World,,region,2018,coal,10099.78,38.1
@@ -54438,16 +54438,16 @@ World,,region,2018,other_fossil,891.382,3.363
 World,,region,2018,nuclear,2658.699,10.03
 World,,region,2018,hydro,4183.848,15.783
 World,,region,2018,wind,1268.261,4.784
-World,,region,2018,solar,576.415,2.174
+World,,region,2018,solar,576.397,2.174
 World,,region,2018,bioenergy,527.102,1.988
 World,,region,2018,other_renewables,81.72,0.308
-World,,region,2019,coal,9889.996,36.742
+World,,region,2019,coal,9889.996,36.741
 World,,region,2019,gas,6402.874,23.787
 World,,region,2019,other_fossil,868.667,3.227
 World,,region,2019,nuclear,2754.083,10.231
 World,,region,2019,hydro,4234.728,15.732
 World,,region,2019,wind,1421.122,5.279
-World,,region,2019,solar,713.52,2.651
+World,,region,2019,solar,713.546,2.651
 World,,region,2019,bioenergy,549.815,2.043
 World,,region,2019,other_renewables,82.95,0.308
 World,,region,2020,coal,9508.341,35.45
@@ -54456,7 +54456,7 @@ World,,region,2020,other_fossil,793.363,2.958
 World,,region,2020,nuclear,2648.782,9.876
 World,,region,2020,hydro,4353.975,16.233
 World,,region,2020,wind,1591.661,5.934
-World,,region,2020,solar,871.117,3.248
+World,,region,2020,solar,871.142,3.248
 World,,region,2020,bioenergy,572.637,2.135
 World,,region,2020,other_renewables,86.122,0.321
 World,,region,2021,coal,10245.893,36.121
@@ -54465,42 +54465,42 @@ World,,region,2021,other_fossil,867.293,3.058
 World,,region,2021,nuclear,2760.491,9.732
 World,,region,2021,hydro,4296.709,15.148
 World,,region,2021,wind,1856.324,6.544
-World,,region,2021,solar,1073.693,3.785
+World,,region,2021,solar,1073.691,3.785
 World,,region,2021,bioenergy,608.348,2.145
 World,,region,2021,other_renewables,86.328,0.304
 World,,region,2022,coal,10365.143,35.715
-World,,region,2022,gas,6604.595,22.757
+World,,region,2022,gas,6604.595,22.758
 World,,region,2022,other_fossil,919.247,3.167
 World,,region,2022,nuclear,2640.44,9.098
 World,,region,2022,hydro,4336.701,14.943
 World,,region,2022,wind,2105.702,7.256
-World,,region,2022,solar,1355.13,4.669
+World,,region,2022,solar,1355.037,4.669
 World,,region,2022,bioenergy,606.802,2.091
 World,,region,2022,other_renewables,87.935,0.303
-World,,region,2023,coal,10532.933,35.312
-World,,region,2023,gas,6711.684,22.501
-World,,region,2023,other_fossil,910.281,3.052
-World,,region,2023,nuclear,2696.662,9.041
-World,,region,2023,hydro,4253.525,14.26
+World,,region,2023,coal,10532.957,35.312
+World,,region,2023,gas,6711.705,22.501
+World,,region,2023,other_fossil,910.293,3.052
+World,,region,2023,nuclear,2696.648,9.041
+World,,region,2023,hydro,4253.507,14.26
 World,,region,2023,wind,2317.965,7.771
-World,,region,2023,solar,1701.757,5.705
-World,,region,2023,bioenergy,614.78,2.061
+World,,region,2023,solar,1701.752,5.705
+World,,region,2023,bioenergy,614.791,2.061
 World,,region,2023,other_renewables,88.404,0.296
-World,,region,2024,coal,10647.425,34.213
-World,,region,2024,gas,6893.527,22.151
-World,,region,2024,other_fossil,905.273,2.909
-World,,region,2024,nuclear,2774.984,8.917
-World,,region,2024,hydro,4462.877,14.34
-World,,region,2024,wind,2506.286,8.053
-World,,region,2024,solar,2205.049,7.085
-World,,region,2024,bioenergy,636.988,2.047
+World,,region,2024,coal,10647.429,34.213
+World,,region,2024,gas,6893.531,22.151
+World,,region,2024,other_fossil,905.283,2.909
+World,,region,2024,nuclear,2774.962,8.917
+World,,region,2024,hydro,4462.836,14.34
+World,,region,2024,wind,2506.231,8.053
+World,,region,2024,solar,2205.079,7.086
+World,,region,2024,bioenergy,636.978,2.047
 World,,region,2024,other_renewables,88.45,0.284
-World,,region,2025,coal,10596.22,33.129
-World,,region,2025,gas,6910.273,21.605
-World,,region,2025,other_fossil,889.873,2.782
-World,,region,2025,nuclear,2805.034,8.77
-World,,region,2025,hydro,4458.7,13.94
-World,,region,2025,wind,2703.986,8.454
-World,,region,2025,solar,2874.245,8.986
-World,,region,2025,bioenergy,655.063,2.048
+World,,region,2025,coal,10596.759,33.131
+World,,region,2025,gas,6910.849,21.607
+World,,region,2025,other_fossil,890.426,2.784
+World,,region,2025,nuclear,2805.016,8.77
+World,,region,2025,hydro,4458.633,13.94
+World,,region,2025,wind,2702.786,8.45
+World,,region,2025,solar,2874.746,8.988
+World,,region,2025,bioenergy,654.35,2.046
 World,,region,2025,other_renewables,90.974,0.284

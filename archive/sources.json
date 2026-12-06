@@ -1,12 +1,12 @@
 {
-  "retrieved": "2026-11-28",
+  "retrieved": "2026-12-06",
   "files": [
     {
       "name": "release_generation_yearly_global.csv",
       "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
-      "bytes": 16149377,
-      "sha256": "43db1b75e3ae16eff5fc62a4bfa1f10876efa24af953e0069a939441ea95c616",
-      "lastModified": "Tue, 17 Nov 2026 18:34:40 GMT"
+      "bytes": 16149413,
+      "sha256": "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81",
+      "lastModified": "Tue, 01 Dec 2026 19:21:39 GMT"
     },
     {
       "name": "ember-yearly-electricity-data.html",
